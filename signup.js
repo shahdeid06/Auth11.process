@@ -6,9 +6,6 @@ function showMessage(text, color = 'red') {
   setTimeout(() => { msgDiv.style.display = 'none'; }, 3000);
 }
 
-// لازم تضيفي مكتبة axios قبل أي استخدام
-// <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
-
 const signForm = document.getElementById("signupForm");
 
 signForm.addEventListener('submit', async (e) => {
@@ -72,3 +69,4 @@ document.getElementById('verifyOtpBtn').addEventListener('click', async () => {
     console.error(err);
   }
 });
+
